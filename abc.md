@@ -5,3 +5,6 @@ Designing test coverage and test cases
 Coordinating test activities for project teams
 Performing test cases on ALM
 Have great insight on Store Catalog, Order, Invoices etc. (optional - can be KT by other team member)
+
+
+https://www.coursera.org/learn/fundamentals-of-test-case-design
